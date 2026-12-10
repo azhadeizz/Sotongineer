@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sotong's Code Review</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="logo">🦑</div>
+    <div>
+      <h1>Sotong's Code Review</h1>
+      <p class="sub">Find the bug, explain it, and teach Sotong.</p>
+    </div>
+  </header>
+
+  <section id="student">
+    <div class="sotongRow">
+      <div class="avatar">🦑</div>
+      <div class="bubbleCol">
+        <div id="bubble" class="bubble">Loading...</div>
+        <div id="source" class="badge" style="display:none"></div>
+      </div>
+    </div>
+
+    <div class="card editor">
+      <div class="editorBar"><i></i><i></i><i></i><span>Sotong.java</span></div>
+      <div id="code"></div>
+    </div>
+
+    <div class="card">
+      <label for="explanation">Your review</label>
+      <textarea id="explanation" placeholder="Click the buggy line above, then tell Sotong why it is wrong and how to fix it."></textarea>
+      <div class="actions">
+        <button id="submitBtn" onclick="submitAnswer()">Send review</button>
+        <button id="nextBtn" onclick="loadNext()" style="display:none">Next snippet</button>
+      </div>
+      <div id="error" class="error"></div>
+      <div id="result"></div>
+      <div id="aiMode" class="aiMode"></div>
+    </div>
+
+    <div class="card">
+      <h3>My progress</h3>
+      <div id="progress"></div>
+      <div class="actions">
+        <button id="adviceBtn" onclick="loadAdvice()">Get feedback on my progress</button>
+      </div>
+      <div id="advice" class="advice" style="display:none">
+        <p id="adviceSummary"></p>
+        <p id="adviceFocus" class="focus"></p>
+        <ul id="adviceTips"></ul>
+        <div id="adviceMode" class="aiMode"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

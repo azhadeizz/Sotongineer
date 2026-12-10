@@ -1,0 +1,5 @@
+# CATEGORY,attempts,correct
+STRING,1,1
+TYPE,1,1
+LOGIC,26,10
+SYNTAX,0,0
