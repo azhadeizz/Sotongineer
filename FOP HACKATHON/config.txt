@@ -1,0 +1,6 @@
+# Copy this file to config.txt and fill in your real key. NEVER commit config.txt to GitHub.
+# Without config.txt the app still works in offline mode (keyword grading).
+API_KEY=sk-fbdf09ece25f77ee6f48265fd33f7e9c19273e24212d4a37
+API_URL=https://api.ilmu.ai/v1/chat/completions
+MODEL=ilmu-glm-5.3-flash
+
